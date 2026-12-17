@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>URL Threat Analyzer | CyberShield</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <link rel="stylesheet" href="../css/analyzer.css">
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <aside class="sidebar">
+        <h2 class="logo">🛡 CyberShield</h2>
+
+        <nav>
+            <a href="../index.html">Dashboard</a>
+            <a href="url-analyzer.html" class="active">URL Analyzer</a>
+            <a href="email-analyzer.html">Email Analyzer</a>
+            <a href="password-checker.html">Password Checker</a>
+        </nav>
+
+        <div class="sidebar-footer">
+            <p>Cybersecurity Awareness Platform</p>
+            <span>Version 2.0</span>
+        </div>
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <h1>URL Threat Analyzer</h1>
+                <p>Identify suspicious URL characteristics.</p>
+            </div>
+
+            <div class="status">
+                <span class="status-dot"></span>
+                Analyzer Active
+            </div>
+        </header>
+
+        <section class="analyzer-box">
+
+            <h2>Analyze a Suspicious URL</h2>
+
+            <p class="description">
+                Enter a URL to inspect its structure and identify
+                potential phishing indicators.
+            </p>
+
+            <form id="urlForm">
+
+                <label for="urlInput">Website URL</label>
+
+                <div class="input-group">
+
+                    <input
+                        type="text"
+                        id="urlInput"
+                        placeholder="https://example.com"
+                        autocomplete="off"
+                        required
+                    >
+
+                    <button type="submit" id="scanButton">
+                        Analyze URL
+                    </button>
+
+                </div>
+
+            </form>
+
+            <p class="privacy-note">
+                This analysis examines URL characteristics.
+                It does not visit the website.
+            </p>
+
+        </section>
+
+        <section id="resultSection" class="result-section hidden">
+
+            <h2>Analysis Results</h2>
+
+            <div class="risk-card">
+
+                <p>Risk Classification</p>
+
+                <h3 id="riskLevel">Unknown</h3>
+
+                <div class="score-container">
+                    <div id="scoreBar"></div>
+                </div>
+
+                <p id="riskScore">Risk Score: 0/100</p>
+
+            </div>
+
+            <div class="result-details">
+
+                <h3>Detected Indicators</h3>
+
+                <div id="indicatorList"></div>
+
+            </div>
+
+            <div class="result-details">
+
+                <h3>URL Information</h3>
+
+                <div id="urlDetails"></div>
+
+            </div>
+
+            <p class="disclaimer">
+                Results are heuristic estimates. A low risk score does not
+                guarantee that a website is safe.
+            </p>
+
+        </section>
+
+        <footer>
+            <p>CyberShield © 2026 | Cybersecurity Awareness Project</p>
+        </footer>
+
+    </main>
+
+</div>
+
+<script src="../js/url-analyzer.js"></script>
+
+</body>
+</html>

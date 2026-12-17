@@ -1,0 +1,146 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CyberShield | Security Dashboard</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <div class="dashboard">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <h2 class="logo">🛡 CyberShield</h2>
+
+            <nav>
+                <a href="index.html" class="active">Dashboard</a>
+                <a href="pages/url-analyzer.html">URL Analyzer</a>
+                <a href="pages/email-analyzer.html">Email Analyzer</a>
+                <a href="pages/password-checker.html">Password Checker</a>
+
+            <div class="sidebar-footer">
+                <p>Cybersecurity Awareness Platform</p>
+                <span>Version 2.0</span>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+
+            <header class="topbar">
+                <div>
+                    <h1>Security Dashboard</h1>
+                    <p>Stay protected. Stay aware.</p>
+                </div>
+
+                <div class="status">
+                    <span class="status-dot"></span>
+                    System Active
+                </div>
+            </header>
+
+            <!-- Welcome -->
+            <section class="welcome">
+                <h2>Welcome to CyberShield</h2>
+                <p>
+                    Analyze suspicious URLs, identify phishing indicators,
+                    and improve your cybersecurity awareness.
+                </p>
+
+                <a href="pages/url-analyzer.html" class="primary-btn">
+                    Start URL Analysis →
+                </a>
+            </section>
+
+            <!-- Statistics -->
+            <section class="stats">
+
+                <div class="stat-card">
+                    <h3>URLs Analyzed</h3>
+                    <p id="urlsAnalyzed">0</p>
+                    <span>Total analysis sessions</span>
+                </div>
+
+                <div class="stat-card">
+                    <h3>Threat Indicators</h3>
+                    <p id="threatsDetected">0</p>
+                    <span>Suspicious patterns found</span>
+                </div>
+
+                <div class="stat-card">
+                    <h3>Safe URLs</h3>
+                    <p id="safeUrls">0</p>
+                    <span>No indicators detected</span>
+                </div>
+
+            </section>
+
+            <!-- Security Tools -->
+            <section class="tools-section">
+
+                <h2>Security Tools</h2>
+
+                <div class="tools-grid">
+
+                    <a href="pages/url-analyzer.html" class="tool-card">
+                        <span>🔗</span>
+                        <h3>URL Analyzer</h3>
+                        <p>Identify suspicious URL patterns.</p>
+                    </a>
+
+                    <a href="pages/email-analyzer.html" class="tool-card">
+                        <span>📧</span>
+                        <h3>Email Analyzer</h3>
+                        <p>Recognize potential phishing emails.</p>
+                    </a>
+
+                    <a href="pages/password-checker.html" class="tool-card">
+                        <span>🔐</span>
+                        <h3>Password Checker</h3>
+                        <p>Evaluate password strength locally.</p>
+                    </a>
+</div>
+
+            </section>
+
+            <!-- Recent Activity -->
+            <section class="activity-section">
+
+    <h2>Recent Analysis</h2>
+
+    <button
+        class="clear-history-btn"
+        onclick="clearScanHistory()"
+    >
+        Clear History
+    </button>
+
+    <div id="recentScans">
+
+        <p class="empty-state">
+            No analysis history yet.
+            Start by analyzing a URL.
+        </p>
+
+    </div>
+
+</section>
+
+            <footer>
+                <p>CyberShield © 2026 | Cybersecurity Awareness Project</p>
+            </footer>
+
+        </main>
+
+    </div>
+
+    <script src="js/main.js"></script>
+
+</body>
+</html>
+```

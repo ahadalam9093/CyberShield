@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Email Phishing Analyzer | CyberShield</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <link rel="stylesheet" href="../css/analyzer.css">
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <aside class="sidebar">
+        <h2 class="logo">🛡 CyberShield</h2>
+
+        <nav>
+            <a href="../index.html">Dashboard</a>
+            <a href="url-analyzer.html">URL Analyzer</a>
+            <a href="email-analyzer.html" class="active">Email Analyzer</a>
+            <a href="password-checker.html">Password Checker</a>
+        </nav>
+
+        <div class="sidebar-footer">
+            <p>Cybersecurity Awareness Platform</p>
+            <span>Version 2.0</span>
+        </div>
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <h1>Email Phishing Analyzer</h1>
+                <p>Identify suspicious email characteristics.</p>
+            </div>
+
+            <div class="status">
+                <span class="status-dot"></span>
+                Analyzer Active
+            </div>
+        </header>
+
+        <section class="analyzer-box">
+
+            <h2>Analyze Suspicious Email</h2>
+
+            <p class="description">
+                Paste suspicious email content below to identify
+                common phishing indicators.
+            </p>
+
+            <form id="emailForm">
+
+                <label for="emailInput">Email Content</label>
+
+                <textarea
+                    id="emailInput"
+                    placeholder="Paste suspicious email content here..."
+                    required
+                ></textarea>
+
+                <button type="submit" class="email-scan-btn">
+                    Analyze Email
+                </button>
+
+            </form>
+
+            <p class="privacy-note">
+                Analysis is performed locally in your browser.
+                Avoid pasting sensitive personal information.
+            </p>
+
+        </section>
+
+        <section id="emailResultSection" class="result-section hidden">
+
+            <h2>Email Analysis Results</h2>
+
+            <div class="risk-card">
+
+                <p>Risk Classification</p>
+
+                <h3 id="emailRiskLevel">Unknown</h3>
+
+                <div class="score-container">
+                    <div id="emailScoreBar"></div>
+                </div>
+
+                <p id="emailRiskScore">Risk Score: 0/100</p>
+
+            </div>
+
+            <div class="result-details">
+
+                <h3>Detected Indicators</h3>
+
+                <div id="emailIndicatorList"></div>
+
+            </div>
+
+            <p class="disclaimer">
+                This tool uses heuristic analysis and cannot guarantee
+                whether an email is genuine or malicious.
+            </p>
+
+        </section>
+
+        <footer>
+            <p>CyberShield © 2026 | Cybersecurity Awareness Project</p>
+        </footer>
+
+    </main>
+
+</div>
+
+<script src="../js/email-analyzer.js"></script>
+
+</body>
+</html>
